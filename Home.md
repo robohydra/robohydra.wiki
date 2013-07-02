@@ -7,6 +7,7 @@ Changes for the next release:
 
 TODO:
 
+* Add a number of expected assertions for a test?
 * Make sure the API is up-to-date (eg. registerPluginObject)
 * Make registerPluginObject work without config ({} by default)
 * See if the CSS can be "fixed" so that it's possible to link to anchors
