@@ -7,6 +7,7 @@ Changes for the next release:
 
 TODO:
 
+* Draw a diagram for summoners, RoboHydra, and give proper names to things
 * Remake the comics with decent lettering?
 * Write a tutorial for summoners?
 * Document how to make your own RoboHydraHead inherited classes with roboHydraHeadType
