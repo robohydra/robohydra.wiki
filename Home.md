@@ -4,17 +4,18 @@ Changes for the next release:
 * Test -> Scenario rename
 * Simplified admin UI
 * MultiHydra
+* roboHydraHeadType
 
 TODO:
 
-* Draw a diagram for summoners, RoboHydra, and give proper names to things
-* Remake the comics with decent lettering?
-* Write a tutorial for summoners?
+* Summoners:
+    * Draw a diagram for summoners, RoboHydra, and give proper names to things
+    * Write a tutorial?
+    * Add an example plugin to examples/
 * Document how to make your own RoboHydraHead inherited classes with roboHydraHeadType
-* Add an example plugin for summoners to examples/
 * Add a number of expected assertions for a test?
 * Make registerPluginObject work without config ({} by default)
-* See if the CSS can be "fixed" so that it's possible to link to anchors
+* See if the CSS can be "fixed" so that it's possible to link to anchors in the documentation (right now the header would cover the first bit of the anchored part)
 * Add links to the documentation in the admin UI?
 * Clearly mark deprecated things:
     * Creating head classes by hand
