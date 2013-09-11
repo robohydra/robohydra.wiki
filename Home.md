@@ -9,7 +9,7 @@ Changes for the next release:
 TODO:
 
 * Summoners:
-    * Draw a diagram for summoners, RoboHydra, and give proper names to things
+    * Improve the diagram, make it step by step with numbers or something
     * Write a tutorial?
     * Add an example plugin to examples/
 * Document how to make your own RoboHydraHead inherited classes with roboHydraHeadType
