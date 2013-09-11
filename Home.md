@@ -17,6 +17,7 @@ TODO:
 * Make registerPluginObject work without config ({} by default)
 * See if the CSS can be "fixed" so that it's possible to link to anchors in the documentation (right now the header would cover the first bit of the anchored part)
 * Add links to the documentation in the admin UI?
+* Add a timestamp of the starting time to the admin UI?
 * Clearly mark deprecated things:
     * Creating head classes by hand
     * Internal APIs (in particular, registerPluginObject)
