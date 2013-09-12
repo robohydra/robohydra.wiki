@@ -9,7 +9,7 @@ Changes for the next release:
 TODO:
 
 * Summoners:
-    * Improve the diagram, make it step by step with numbers or something
+    * Rename robohydraPicker to simply hydraPicker
     * Write a tutorial?
     * Add an example plugin to examples/
 * Document how to make your own RoboHydraHead inherited classes with roboHydraHeadType
