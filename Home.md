@@ -8,9 +8,7 @@ Changes for the next release:
 
 TODO:
 
-* Summoners:
-    * Rename robohydraPicker to simply hydraPicker
-    * Add an example plugin to examples/
+* Rename robohydraPicker to simply hydraPicker
 * Document how to make your own RoboHydraHead inherited classes with roboHydraHeadType
 * Add a number of expected assertions for a test?
 * Make registerPluginObject work without config ({} by default)
