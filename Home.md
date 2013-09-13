@@ -24,3 +24,7 @@ TODO:
     * startTest / stopTest
     * Using "tests" instead of "scenarios" in plugins
     * Any APIs in the admin interface that use the word "test", and the test results
+* Have a look at different argument parsing modules:
+    * https://github.com/visionmedia/commander.js (updates)
+    * https://github.com/isaacs/nopt
+    * https://github.com/harthur/nomnom
