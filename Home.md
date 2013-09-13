@@ -10,7 +10,6 @@ TODO:
 
 * Summoners:
     * Rename robohydraPicker to simply hydraPicker
-    * Write a tutorial?
     * Add an example plugin to examples/
 * Document how to make your own RoboHydraHead inherited classes with roboHydraHeadType
 * Add a number of expected assertions for a test?
