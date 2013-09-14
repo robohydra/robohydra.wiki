@@ -26,3 +26,4 @@ TODO:
     * https://github.com/visionmedia/commander.js (updates)
     * https://github.com/isaacs/nopt
     * https://github.com/harthur/nomnom
+* Make a standard plugin to simulate slow connections?
