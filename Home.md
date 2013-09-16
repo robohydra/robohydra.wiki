@@ -9,6 +9,7 @@
 # For the next beta
 
 * Make registerPluginObject work without config ({} by default)
+* Refactor _requirePlugin
 * Add a timestamp of the starting time to the admin UI?
 * Add links to the documentation in the admin UI?
 * Figure out a good way to document changes between releases
