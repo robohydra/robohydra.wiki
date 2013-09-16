@@ -9,6 +9,8 @@
 # For the next beta
 
 * Make registerPluginObject work without config ({} by default)
+    * There seems to be nothing to do? See change in pluginInfoObject in helpers.js
+    * Make sure there are tests for this!
 * Refactor _requirePlugin
 * Add a timestamp of the starting time to the admin UI?
 * Add links to the documentation in the admin UI?
