@@ -13,8 +13,6 @@
     * Is the API even corret? If registerPluginObject is part of the public API and developers are going to use it from plugins, one would expect that those loaded plugins would have access to the configuration passed on the command-line, right? But that configuration is probably not available... or maybe it doesn't matter because the developer should load whatever configuration (it has access to it because it's passed to getBodyParts in the first place).
     * Make sure there are tests for this!
 * Refactor _requirePlugin
-* Add a timestamp of the starting time to the admin UI?
-* Add links to the documentation in the admin UI?
 * Figure out a good way to document changes between releases
 * Clearly mark deprecated things (both documentation and usage, if possible):
     * Creating head classes by hand
