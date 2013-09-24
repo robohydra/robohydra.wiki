@@ -10,8 +10,6 @@
 
 # For the next beta
 
-* Make registerPluginObject work without config ({} by default)
-    * Make sure there are tests for this!
 * Refactor _requirePlugin (what about it?)
 * Figure out a good way to document changes between releases
 * Clearly mark deprecated things (both documentation and usage, if possible):
