@@ -10,7 +10,6 @@
 
 # For the next beta
 
-* Refactor _requirePlugin (what about it?)
 * Figure out a good way to document changes between releases
 * Clearly mark deprecated things (both documentation and usage, if possible):
     * Creating head classes by hand
