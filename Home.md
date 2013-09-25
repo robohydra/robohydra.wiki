@@ -1,13 +1,3 @@
-# Changes for the next release
-
-* REST API
-* Test -> Scenario rename
-* Simplified admin UI
-* MultiHydra
-* roboHydraHeadType
-* Scenarios can be written in a special directory inside the plugin and they will be automatically loaded (much easier maintenance for plugins with many scenarios)
-* New "fixture" module passed to plugins (with only fixture.load)
-
 # For the next beta
 
 * Test before release
