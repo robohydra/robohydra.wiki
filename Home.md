@@ -1,6 +1,7 @@
 # For the next beta
 
 * Test before release
+* Update the usecases page ("tests" -> "scenarios") together with the release
 
 # For future versions
 
