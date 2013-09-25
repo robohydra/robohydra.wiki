@@ -10,14 +10,7 @@
 
 # For the next beta
 
-* Check what happens if the fixture doesn't exist when calling fixtures.load
-* Clearly mark deprecated things (both documentation and usage, if possible):
-    * Creating head classes by hand
-    * Internal APIs (in particular, registerPluginObject)
-    * getParams
-    * startTest / stopTest
-    * Using "tests" instead of "scenarios" in plugins
-    * Any APIs in the admin interface that use the word "test", and the test results
+* Test before release
 
 # For future versions
 
