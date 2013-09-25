@@ -10,7 +10,7 @@
 
 # For the next beta
 
-* Figure out a good way to document changes between releases
+* Check what happens if the fixture doesn't exist when calling fixtures.load
 * Clearly mark deprecated things (both documentation and usage, if possible):
     * Creating head classes by hand
     * Internal APIs (in particular, registerPluginObject)
