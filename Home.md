@@ -1,5 +1,6 @@
 # For the next beta
 
+* Document frontend-dev-proxy properly, and maybe move the documentation for the standard plugins to the website?
 * Test before release
 * Update the usecases page ("tests" -> "scenarios") together with the release
 
