@@ -2,6 +2,7 @@
 
 * Test before release
 * Think about the URL that goes into the logger log file: it's the possibly rewritten URL, not the one the browser actually sent. This can be confusing, but the rewritten URL can certainly be useful. Maybe add it with a fake header, or simply add another line/field for it?
+* Should the req.url contain the query parameters?
 * Update the usecases page ("tests" -> "scenarios") together with the release
 
 # For future versions
