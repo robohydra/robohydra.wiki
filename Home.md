@@ -3,6 +3,9 @@
 * Test before release
 * Think about the URL that goes into the logger log file: it's the possibly rewritten URL, not the one the browser actually sent. This can be confusing, but the rewritten URL can certainly be useful. Maybe add it with a fake header, or simply add another line/field for it?
 * Should the req.url contain the query parameters?
+    * It's nice that the original, untampered-with URL is available (order of query parameters or whatever)
+    * It's dangerous to change because some things, like caches or whatever, might depend on it
+    * If it's really that annoying, there could be a req.urlPath or something without the "?" and what follows it
 
 # For future versions
 
