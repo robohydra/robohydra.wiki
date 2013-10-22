@@ -6,6 +6,7 @@
     * It's nice that the original, untampered-with URL is available (order of query parameters or whatever)
     * It's dangerous to change because some things, like caches or whatever, might depend on it
     * If it's really that annoying, there could be a req.urlPath or something without the "?" and what follows it
+* Make the fucking setHeaderHost true by default?
 
 # For future versions
 
