@@ -8,6 +8,7 @@
     * If it's really that annoying, there could be a req.urlPath or something without the "?" and what follows it
 * Make the fucking setHeaderHost true by default?
 * Add a Status code to the dynamic head interface (for static heads)?
+* New dynamic heads should take precedence? Makes sense, but in that case the logger plugin won't work anymore :-(
 
 # For future versions
 
