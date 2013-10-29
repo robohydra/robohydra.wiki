@@ -1,8 +1,6 @@
 # For the next beta
 
 * Test before release
-* Think about the URL that goes into the logger log file: it's the possibly rewritten URL, not the one the browser actually sent. This can be confusing, but the rewritten URL can certainly be useful. Maybe add it with a fake header, or simply add another line/field for it?
-* New dynamic heads should take precedence? Makes sense, but in that case the logger plugin won't work anymore :-(
 
 # For future versions
 
