@@ -1,6 +1,7 @@
 # For the next beta
 
 * Test before release
+* Find and fix the summoner bug!!!11
 
 # For future versions
 
