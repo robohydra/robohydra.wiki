@@ -1,7 +1,7 @@
 # For the next beta
 
 * Test before release
-* Find and fix the summoner bug!!!11
+* Find and fix the summoner bug!!!11 - It seems the last hydra to be created makes ALL hydras have its name
 
 # For future versions
 
