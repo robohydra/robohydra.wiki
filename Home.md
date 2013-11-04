@@ -1,7 +1,6 @@
 # For the next beta
 
 * Test before release
-* Think about the "reset" method for heads (for starting scenarios), find a final solution, implement and test
 
 # For future versions
 
