@@ -4,6 +4,10 @@
 
 # For future versions
 
+* Allow RoboHydra to work as an HTTP proxy?
+    * Ideally it would be a plugin
+    * Maybe it's enough with hijacking a single domain so everything it easier
+    * But in the general case, heads would have to be configured for both a domain and a path (but by default reverse proxy?)
 * Get rid of "detached" and use "attached" instead?
     * The problem here is that there's a method "attached" already, and that gets overwritten if "attached" is in the list of optional properties.
     * It's also kind of annoying that you can assume that whatever you pass in the constructor will become a property, except "attached" which would be an exception.
