@@ -1,7 +1,3 @@
-# For the next beta
-
-* Test before release
-
 # For future versions
 
 * Allow RoboHydra to work as an HTTP proxy?
