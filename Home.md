@@ -1,5 +1,6 @@
 # For future versions
 
+* Add a small generator/template for plugins/scenarios?
 * Allow RoboHydra to work as an HTTP proxy?
     * Ideally it would be a plugin
     * Maybe it's enough with hijacking a single domain so everything it easier
