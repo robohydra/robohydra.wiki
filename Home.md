@@ -1,5 +1,6 @@
 # For future versions
 
+* Add a way to specify the port in the configuration file
 * Find a way to make it evident in the documentation that the configuration file doesn't include heads
 * Add a small generator/template for plugins/scenarios?
 * Allow RoboHydra to work as an HTTP proxy?
