@@ -1,7 +1,6 @@
 # For future versions
 
-* Add a "pluginPaths" property in the config file
-* Extend the -P flag to also accept paths
+* Find a way to make it evident in the documentation that the configuration file doesn't include heads
 * Add a small generator/template for plugins/scenarios?
 * Allow RoboHydra to work as an HTTP proxy?
     * Ideally it would be a plugin
