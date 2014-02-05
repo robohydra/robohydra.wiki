@@ -1,5 +1,7 @@
 # For future versions
 
+* Finish API documentation, publish
+* Check if serveStaticFile has a bug with filenames containing "?"
 * Have a look at different argument parsing modules:
     * https://github.com/visionmedia/commander.js (updates)
     * https://github.com/isaacs/nopt
