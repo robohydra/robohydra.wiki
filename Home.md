@@ -1,6 +1,6 @@
 # For future versions
 
-* Finish API documentation, publish
+* Merge Request/Response object API documentation with the generated one and publish everything
 * Check if serveStaticFile has a bug with filenames containing "?"
 * Have a look at different argument parsing modules:
     * https://github.com/visionmedia/commander.js (updates)
