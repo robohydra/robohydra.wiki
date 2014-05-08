@@ -4,7 +4,6 @@
     * https://github.com/visionmedia/commander.js (updates)
     * https://github.com/isaacs/nopt
     * https://github.com/harthur/nomnom
-* See if a copy of the request object can be made in _handle, as to not tamper with it when adding the "params"
 * Add a number of expected assertions for a test?
 * Make a standard plugin to simulate slow connections?
 * Find a way to make it evident in the documentation that the configuration file doesn't include heads
