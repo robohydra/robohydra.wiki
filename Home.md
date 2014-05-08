@@ -4,9 +4,10 @@
     * https://github.com/visionmedia/commander.js (updates)
     * https://github.com/isaacs/nopt
     * https://github.com/harthur/nomnom
+* Separate the documentation so that scenarios get more visibility, probably in their own page
+* Find a way to make it evident in the documentation that the configuration file doesn't include heads
 * Add a number of expected assertions for a test?
 * Make a standard plugin to simulate slow connections?
-* Find a way to make it evident in the documentation that the configuration file doesn't include heads
 * Allow RoboHydra to work as an HTTP proxy?
     * Ideally it would be a plugin
     * Maybe it's enough with hijacking a single domain so everything it easier
