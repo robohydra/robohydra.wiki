@@ -1,5 +1,7 @@
 # For future versions
 
+* Make a non-round-robin way to go through several static responses
+* "http" -> "https" when "secure" is true
 * Have a look at different argument parsing modules:
     * https://github.com/visionmedia/commander.js (updates)
     * https://github.com/isaacs/nopt
