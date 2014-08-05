@@ -1,5 +1,6 @@
 # For future versions
 
+* Create a "follow" method, similar to "chain" but called on the target response. Mark "chain" as deprecated because confusing.
 * Make a non-round-robin way to go through several static responses
 * "http" -> "https" when "secure" is true
 * Have a look at different argument parsing modules:
