@@ -9,7 +9,6 @@
 * Find a way to make it evident in the documentation that the configuration file doesn't include heads
 * Add WebSockets support?
 * Add a number of expected assertions for a test?
-* Make a standard plugin to simulate slow connections?
 * Allow RoboHydra to work as an HTTP proxy?
     * Ideally it would be a plugin
     * Maybe it's enough with hijacking a single domain so everything it easier
