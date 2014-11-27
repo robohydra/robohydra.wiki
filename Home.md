@@ -17,3 +17,19 @@
     * Maybe it's enough with hijacking a single domain so everything it easier
     * But in the general case, heads would have to be configured for both a domain and a path (but by default reverse proxy?)
 * See if the CSS can be "fixed" so that it's possible to link to anchors in the documentation (right now the header would cover the first bit of the anchored part)
+
+
+# Release checklist
+
+* Update version in:
+    * bin/robohydra.js
+    * package.json
+* Tag in Git
+* Make sure the ChangeLog has the final date and version number
+* Update documentation site:
+    * Update API documentation: yuidoc
+    * Copy docs/head to docs/<VERSION>
+    * docs/index.html
+    * docs/tutorial/index.html
+    * tutorial/index.html
+    * tutorial/advanced/index.html
