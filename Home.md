@@ -28,6 +28,7 @@
 * Make sure the ChangeLog has the final date and version number
 * Update documentation site:
     * Update API documentation: yuidoc
+    * Update docs/head/changes/index.md
     * Copy docs/head to docs/<VERSION>
     * docs/index.html
     * docs/tutorial/index.html
