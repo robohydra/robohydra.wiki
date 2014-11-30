@@ -2,7 +2,7 @@
 
 * Make the error clearer in registerPluginObject when not passing the correct params
 * Create a "follow" method, similar to "chain" but called on the target response. Mark "chain" as deprecated because confusing.
-* Make a head type that implements the [mountebank](http://www.mbtest.org/docs/gettingStarted) API
+* Make a head type that implements the [mountebank](http://www.mbtest.org/docs/gettingStarted) API?
 * Have a look at different argument parsing modules:
     * https://github.com/visionmedia/commander.js (updates)
     * https://github.com/isaacs/nopt
