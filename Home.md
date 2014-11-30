@@ -1,14 +1,13 @@
 # For future versions
 
-* Create a "follow" method, similar to "chain" but called on the target response. Mark "chain" as deprecated because confusing.
+* Separate the documentation so that scenarios get more visibility, probably in their own page
+* Find a way to make it evident in the documentation that the configuration file doesn't include heads
+* Add WebSockets support?
 * Make a head type that implements the [mountebank](http://www.mbtest.org/docs/gettingStarted) API?
 * Have a look at different argument parsing modules:
     * https://github.com/visionmedia/commander.js (updates)
     * https://github.com/isaacs/nopt
     * https://github.com/harthur/nomnom
-* Separate the documentation so that scenarios get more visibility, probably in their own page
-* Find a way to make it evident in the documentation that the configuration file doesn't include heads
-* Add WebSockets support?
 * Add a number of expected assertions for a test?
 * Allow RoboHydra to work as an HTTP proxy?
     * Ideally it would be a plugin
