@@ -28,8 +28,8 @@
     * Update API documentation: yuidoc
     * Update docs/head/changes/index.md
     * Copy docs/head to docs/<VERSION>
-    * docs/index.html
-    * docs/tutorial/index.html
-    * tutorial/index.html
-    * tutorial/advanced/index.html
+    * docs/index.md (including adding back the banner pointing to the HEAD documentation)
+    * docs/tutorial/index.md
+    * tutorial/index.md
+    * tutorial/advanced/index.md
 * Release in npm
