@@ -22,7 +22,7 @@
 * Update version in:
     * bin/robohydra.js
     * package.json
-* Make sure the ChangeLog has the final date and version number
+    * ChangeLog (also final date and double-check contents)
 * Tag in Git
 * Update documentation site:
     * Update API documentation: yuidoc
