@@ -22,8 +22,8 @@
 * Update version in:
     * bin/robohydra.js
     * package.json
-* Tag in Git
 * Make sure the ChangeLog has the final date and version number
+* Tag in Git
 * Update documentation site:
     * Update API documentation: yuidoc
     * Update docs/head/changes/index.md
@@ -32,3 +32,4 @@
     * docs/tutorial/index.html
     * tutorial/index.html
     * tutorial/advanced/index.html
+* Release in npm
