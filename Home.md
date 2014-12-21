@@ -31,6 +31,7 @@
     * tutorial/index.html
     * tutorial/advanced/index.html
     * Copy docs/head to docs/<VERSION>
+    * Make sure docs/NEWVERSION/changes/index.md is up-to-date
     * docs/NEWVERSION/index.md (add the banner pointing to the HEAD documentation)
-    * Update docs/head/changes/index.md
+    * Remove list of changes from docs/head/changes/index.md
 * Release in npm
