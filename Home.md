@@ -26,10 +26,11 @@
 * Tag in Git
 * Update documentation site:
     * Update API documentation: yuidoc
-    * Update docs/head/changes/index.md
+    * docs/index.html
+    * docs/tutorial/index.html
+    * tutorial/index.html
+    * tutorial/advanced/index.html
     * Copy docs/head to docs/<VERSION>
-    * docs/index.md (including adding back the banner pointing to the HEAD documentation)
-    * docs/tutorial/index.md
-    * tutorial/index.md
-    * tutorial/advanced/index.md
+    * docs/NEWVERSION/index.md (add the banner pointing to the HEAD documentation)
+    * Update docs/head/changes/index.md
 * Release in npm
