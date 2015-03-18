@@ -2,7 +2,6 @@
 
 * Add the possibility to add a dynamic delay head? Maybe create RoboHydraHeadDelayer?
 * Separate the documentation so that scenarios get more visibility, probably in their own page
-* Find a way to make it evident in the documentation that the configuration file doesn't include heads
 * Add a number of expected assertions for a test?
 * Allow RoboHydra to work as an HTTP proxy?
     * Ideally it would be a plugin
