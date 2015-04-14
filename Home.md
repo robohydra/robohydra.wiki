@@ -23,7 +23,7 @@
     * docs/tutorial/index.html
     * tutorial/index.html
     * tutorial/advanced/index.html
-    * Copy docs/head to docs/<VERSION>
+    * Copy docs/head to docs/NEWVERSION
     * docs/NEWVERSION/index.md (add the banner pointing to the HEAD documentation)
     * docs/OLDVERSION/index.md (add the banner pointing to the new version documentation)
     * Make sure docs/NEWVERSION/changes/index.md is up-to-date
