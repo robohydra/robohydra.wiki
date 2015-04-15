@@ -1,6 +1,7 @@
 # For future versions
 
-* Add the possibility to add a dynamic delay head? Maybe create RoboHydraHeadDelayer?
+* Add the possibility to add a dynamic delay head? Maybe create RoboHydraHeadDelayer? Then add it to the admin UI
+* Change order of heads? Sound messy...
 * Add a number of expected assertions for a test?
 * Allow RoboHydra to work as an HTTP proxy?
     * Ideally it would be a plugin
