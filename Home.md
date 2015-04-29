@@ -1,5 +1,6 @@
 # For future versions
 
+* Update documentation for command-line options
 * ~~Add the possibility to add a dynamic delay head? Maybe create RoboHydraHeadDelayer? Then add it to the admin UI~~
 * Change order of heads? Sound messy...
 * Add a number of expected assertions for a test?
