@@ -30,6 +30,6 @@
     * docs/NEWVERSION/index.md (add the banner pointing to the HEAD documentation)
     * docs/OLDVERSION/index.md (add the banner pointing to the new version documentation)
     * Make sure docs/NEWVERSION/changes/index.md is up-to-date
-    * Remove list of changes from docs/head/changes/index.md
+    * Remove list of changes and update "old" version in docs/head/changes/index.md
 * Release in npm (`npm publish`)
 * Change back the version numbers from the first block, commit and push
