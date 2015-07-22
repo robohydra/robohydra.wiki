@@ -9,7 +9,7 @@
     * Ideally it would be a plugin
     * Maybe it's enough with hijacking a single domain so everything it easier
     * But in the general case, heads would have to be configured for both a domain and a path (but by default reverse proxy?)
-* See if the CSS can be "fixed" so that it's possible to link to anchors in the documentation (right now the header would cover the first bit of the anchored part)
+* ~~See if the CSS can be "fixed" so that it's possible to link to anchors in the documentation (right now the header would cover the first bit of the anchored part)~~
 
 
 # Release checklist
