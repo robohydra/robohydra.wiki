@@ -1,6 +1,6 @@
 # For future versions
 
-* Update documentation for command-line options
+* ~~Update documentation for command-line options~~
 * Make sure RoboHydra objects (request and response?) are compatible with [streams](https://github.com/substack/stream-handbook)
 * ~~Add the possibility to add a dynamic delay head? Maybe create RoboHydraHeadDelayer? Then add it to the admin UI~~
 * Change order of heads? Sound messy...
