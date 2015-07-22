@@ -9,7 +9,6 @@
     * Ideally it would be a plugin
     * Maybe it's enough with hijacking a single domain so everything it easier
     * But in the general case, heads would have to be configured for both a domain and a path (but by default reverse proxy?)
-* ~~Make a head type that implements the [mountebank](http://www.mbtest.org/docs/gettingStarted) API?~~ That's for unit testing, RoboHydra should probably not try to solve that problem
 * See if the CSS can be "fixed" so that it's possible to link to anchors in the documentation (right now the header would cover the first bit of the anchored part)
 
 
