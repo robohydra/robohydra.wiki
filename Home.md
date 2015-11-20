@@ -32,3 +32,4 @@
     * Remove list of changes and update "old" version in docs/head/changes/index.md
 * Release in npm (`npm publish`)
 * Change back the version numbers from the first block, commit and push
+* Announce on the mailing list and Twitter!
