@@ -1,3 +1,9 @@
+# Check
+
+* Why aren't tests failing???
+* Update to use snyk and upgrade dependencies
+* Test WS to make sure the upgrade didn't break anything
+
 # For future versions
 
 * ~~Update documentation for command-line options~~
