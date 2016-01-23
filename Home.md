@@ -1,15 +1,14 @@
 # For future versions
 
-* ~~Update documentation for command-line options~~
+* Export/inspect heads from the admin UI?
 * Make sure RoboHydra objects (request and response?) are compatible with [streams](https://github.com/substack/stream-handbook)
-* ~~Add the possibility to add a dynamic delay head? Maybe create RoboHydraHeadDelayer? Then add it to the admin UI~~
+* Add the possibility to add RoboHydraHeadDelayer heads from the admin UI
 * Change order of heads? Sound messy...
 * Add a number of expected assertions for a test?
 * Allow RoboHydra to work as an HTTP proxy?
     * Ideally it would be a plugin
     * Maybe it's enough with hijacking a single domain so everything it easier
     * But in the general case, heads would have to be configured for both a domain and a path (but by default reverse proxy?)
-* ~~See if the CSS can be "fixed" so that it's possible to link to anchors in the documentation (right now the header would cover the first bit of the anchored part)~~
 
 
 # Release checklist
