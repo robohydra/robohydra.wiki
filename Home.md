@@ -1,6 +1,8 @@
 # For future versions
 
 * Export/inspect heads from the admin UI?
+    * Might be really difficult because of the custom heads
+    * Maybe there could be an explicit export method that, if not implemented, it will return something boring
 * Make sure RoboHydra objects (request and response?) are compatible with [streams](https://github.com/substack/stream-handbook)
 * Add the possibility to add RoboHydraHeadDelayer heads from the admin UI
 * Change order of heads? Sound messy...
