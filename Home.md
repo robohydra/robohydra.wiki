@@ -31,5 +31,6 @@
     * Make sure docs/NEWVERSION/changes/index.md is up-to-date
     * Remove list of changes and update "old" version in docs/head/changes/index.md
 * Release in npm (`npm publish`)
+* Make sure it can be installed and it passes some smoke tests
 * Change back the version numbers from the first block, commit and push
 * Announce on the mailing list and Twitter!
