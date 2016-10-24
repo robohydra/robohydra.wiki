@@ -1,8 +1,3 @@
-# Short-term
-
-* Serve static files with a decent `Content-Type`
-* Allow `RoboHydraHeadFilesystem` to pass-through when it doesn't find a file to serve
-
 # For future versions
 
 * Export/inspect heads from the admin UI?
